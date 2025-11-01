@@ -1,14 +1,12 @@
 # 📝 BLOG-MERN
 
 A full-stack blog application built using the **MERN Stack (MongoDB, Express.js, React.js, Node.js)**.  
-Users can create, edit, delete, and view blog posts with a clean and modern UI.
+Users can view and comment on post easily.
 
 ---
 
 ## 🚀 Features
 
-- ✍️ Create, edit, and delete blog posts  
-- 🧑‍💻 User authentication (login/signup)  
 - 💬 Comment system  
 - 🗄️ MongoDB database integration  
 - ⚡ RESTful API using Express and Node.js  
@@ -18,8 +16,8 @@ Users can create, edit, delete, and view blog posts with a clean and modern UI.
 
 ## 🛠️ Tech Stack
 
-**Frontend:** React, React Router, Axios, CSS/Tailwind  
-**Backend:** Node.js, Express.js, MongoDB, Mongoose  
+**Frontend:** React, React Router, CSS/Tailwind  
+**Backend:** Node.js, Express.js, MongoDB, React
 **Tools:** VS Code, Git, GitHub, Postman  
 
 ---
